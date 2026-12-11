@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>evident — частная стоматология</title>
+  <meta name="description" content="evident — частная стоматологическая клиника: ортодонтия, эстетика, имплантация и лечение без спешки. Концепт сайта для портфолио.">
+  <meta name="theme-color" content="#f1f1f6">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="evident — частная стоматология">
+  <meta property="og:description" content="Уверенная улыбка начинается здесь. Концепт сайта стоматологической клиники для портфолио.">
+  <!-- Абсолютные адреса: соцсети не понимают относительный путь. При переезде поменять здесь и SITE в tools/deploy.mjs -->
+  <link rel="canonical" href="https://dane-it.github.io/evident/">
+  <meta property="og:url" content="https://dane-it.github.io/evident/">
+  <meta property="og:image" content="https://dane-it.github.io/evident/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Первый экран сайта evident: слово evident и стеклянный зуб">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/rethink-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/inter-tight-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./fonts/fonts.css">
+  <script>
+    // Включаем слой анимаций до первой отрисовки, чтобы не было мигания; страховка снимает флаг, если модуль не загрузился
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('motion');
+      setTimeout(function () {
+        if (!document.documentElement.classList.contains('motion-ready')) document.documentElement.classList.remove('motion');
+      }, 4000);
+    }
+  </script>
+  <script type="module" crossorigin src="./assets/index-BKEABNBg.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D9MW4CEn.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к&nbsp;содержанию</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="logo" href="#top" aria-label="evident, наверх страницы">
+        <svg class="logo__mark" viewBox="0 0 13 13" aria-hidden="true"><path d="M6.5 0.75v11.5M0.75 6.5h11.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        <span>evident</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#doctors">Врачи</a></li>
+          <li><a href="#results">Результаты</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--primary site-header__cta" href="#contact">Записаться</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-open="false">
+    <nav aria-label="Меню">
+      <ul>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#doctors">Врачи</a></li>
+        <li><a href="#results">Результаты</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__cta">
+      <a class="btn btn--primary" href="#contact">Записаться на&nbsp;консультацию</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 class="visually-hidden" id="hero-title">evident — частная стоматологическая клиника</h1>
+      <div class="hero__stage">
+        <p class="hero__word" aria-hidden="true" data-decorative>evident</p>
+        <div class="tooth hero__tooth" data-tooth data-intro style="--d: 250">
+          <img class="tooth__poster" src="./img/tooth-poster.webp" width="900" height="900" alt="" fetchpriority="high" decoding="async">
+          <canvas class="tooth__canvas" aria-hidden="true"></canvas>
+        </div>
+        <p class="hero__caption hero__caption--left" data-intro style="--d: 500">Уверенная улыбка<br>начинается здесь</p>
+        <p class="hero__caption hero__caption--right" data-intro style="--d: 580">Частный подход<br>к&nbsp;лечению</p>
+      </div>
+      <div class="hero__trust" data-intro style="--d: 680">
+        <ul class="avatars" aria-hidden="true">
+          <li><img src="./img/avatar-1.webp" width="160" height="160" alt=""></li>
+          <li><img src="./img/avatar-2.webp" width="160" height="160" alt=""></li>
+          <li><img src="./img/avatar-3.webp" width="160" height="160" alt=""></li>
+        </ul>
+        <p class="hero__trust-title">Нам доверяют требовательные пациенты</p>
+        <p class="hero__trust-text muted">Современное лечение и&nbsp;бережный подход для&nbsp;улыбки, которой хочется делиться</p>
+      </div>
+      <a class="btn btn--primary btn--lg hero__cta" href="#contact" data-intro style="--d: 760">Бесплатная консультация</a>
+    </section>
+
+    <section class="section stats" id="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 class="section__title" id="stats-title" data-reveal>Созданы для&nbsp;улыбок</h2>
+        <ul class="stats__grid" data-reveal data-reveal-group>
+          <li class="stat">
+            <p class="stat__value"><span class="visually-hidden">10+</span><span aria-hidden="true"><span data-count="10">10</span>+</span></p>
+            <p class="stat__label">лет опыта</p>
+            <p class="stat__text muted">Качественное лечение с&nbsp;проверенной экспертизой и&nbsp;стабильным результатом</p>
+          </li>
+          <li class="stat">
+            <p class="stat__value"><span class="visually-hidden">15 000+</span><span aria-hidden="true"><span data-count="15000">15&nbsp;000</span>+</span></p>
+            <p class="stat__label">довольных пациентов</p>
+            <p class="stat__text muted">Нам доверяют те, кто ценит комфорт, эстетику и&nbsp;результат на&nbsp;годы</p>
+          </li>
+          <li class="stat">
+            <p class="stat__value"><span class="visually-hidden">4,9 из&nbsp;5</span><span aria-hidden="true"><span data-count="4.9" data-decimals="1">4,9</span><span class="stat__star">★</span></span></p>
+            <p class="stat__label">средняя оценка пациентов</p>
+            <p class="stat__text muted">Стабильно высокие оценки за&nbsp;сервис и&nbsp;бережное отношение</p>
+          </li>
+          <li class="stat">
+            <p class="stat__value"><span class="visually-hidden">5 000+</span><span aria-hidden="true"><span data-count="5000">5&nbsp;000</span>+</span></p>
+            <p class="stat__label">процедур в&nbsp;год</p>
+            <p class="stat__text muted">Профилактика, лечение и&nbsp;эстетическая стоматология в&nbsp;одной клинике</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section approach" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="approach__intro" data-reveal data-reveal-group>
+          <p class="approach__lead">Мы делаем больше, чем лечим зубы, —<span class="accent">создаём комфорт и&nbsp;доверие в&nbsp;каждом визите</span></p>
+          <h2 class="section__title approach__title" id="approach-title">Выбор <span class="second">уверенных улыбок</span></h2>
+          <p class="approach__text muted">Спокойное пространство, где тревогу сменяет уверенность. Каждое лечение подбирается индивидуально и&nbsp;проводится на&nbsp;современном оборудовании — аккуратно и&nbsp;понятно от&nbsp;первого визита до&nbsp;результата.</p>
+        </div>
+        <ul class="values" data-reveal data-reveal-group>
+          <li class="value" style="--a: -56deg; --spin: 50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">спокойная атмосфера</span></li>
+          <li class="value" style="--a: -3deg; --spin: -50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">персональный план</span></li>
+          <li class="value" style="--a: 212deg; --spin: 50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">современные технологии</span></li>
+          <li class="value" style="--a: 147deg; --spin: -50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">внимание к&nbsp;деталям</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section treatments" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 class="section__title treatments__title" id="services-title" data-reveal>Наши услуги</h2>
+        <div class="treatments__body" data-treatments>
+          <div class="treatments__photo" aria-hidden="true">
+          <img src="./img/service-ortho.webp" width="900" height="700" alt="" data-image="ortho" class="is-active" loading="lazy" decoding="async">
+          <img src="./img/service-aesthetic.webp" width="900" height="700" alt="" data-image="aesthetic" loading="lazy" decoding="async">
+          <img src="./img/service-perio.webp" width="900" height="700" alt="" data-image="perio" loading="lazy" decoding="async">
+          <img src="./img/service-implant.webp" width="900" height="700" alt="" data-image="implant" loading="lazy" decoding="async">
+          <img src="./img/service-prosthetics.webp" width="900" height="700" alt="" data-image="prosthetics" loading="lazy" decoding="async">
+          <img src="./img/service-therapy.webp" width="900" height="700" alt="" data-image="therapy" loading="lazy" decoding="async">
+          </div>
+          <ul class="treatments__list" data-reveal data-reveal-group>
+          <li class="treatment" data-image="ortho">
+            <img class="treatment__thumb" src="./img/service-ortho-thumb.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <h3 class="treatment__name">Ортодонтия</h3>
+            <div class="treatment__desc">
+              <p class="treatment__short">Выравнивание зубов и&nbsp;прикуса для&nbsp;здоровой и&nbsp;гармоничной улыбки</p>
+              <div class="treatment__more" id="treatment-more-ortho"><p>Брекеты или&nbsp;элайнеры под ваш ритм жизни: план лечения и&nbsp;3D-модель результата ещё до&nbsp;старта</p><a class="treatment__book" href="#contact" data-service="Ортодонтия">Записаться на&nbsp;услугу</a></div>
+            </div>
+            <button class="treatment__toggle" type="button" aria-expanded="false" aria-controls="treatment-more-ortho">
+              <span class="visually-hidden">Подробнее: Ортодонтия</span>
+              <svg class="treatment__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              <span class="treatment__cross" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="treatment" data-image="aesthetic">
+            <img class="treatment__thumb" src="./img/service-aesthetic-thumb.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <h3 class="treatment__name">Эстетическая стоматология</h3>
+            <div class="treatment__desc">
+              <p class="treatment__short">Отбеливание, виниры и&nbsp;реставрации для&nbsp;естественной красоты улыбки</p>
+              <div class="treatment__more" id="treatment-more-aesthetic"><p>Подбираем оттенок и&nbsp;форму под черты лица, чтобы улыбка выглядела естественно и&nbsp;держалась годами</p><a class="treatment__book" href="#contact" data-service="Эстетическая стоматология">Записаться на&nbsp;услугу</a></div>
+            </div>
+            <button class="treatment__toggle" type="button" aria-expanded="false" aria-controls="treatment-more-aesthetic">
+              <span class="visually-hidden">Подробнее: Эстетическая стоматология</span>
+              <svg class="treatment__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              <span class="treatment__cross" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="treatment" data-image="perio">
+            <img class="treatment__thumb" src="./img/service-perio-thumb.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <h3 class="treatment__name">Пародонтология</h3>
+            <div class="treatment__desc">
+              <p class="treatment__short">Профилактика и&nbsp;лечение заболеваний дёсен и&nbsp;тканей вокруг зуба</p>
+              <div class="treatment__more" id="treatment-more-perio"><p>Мягко снимаем воспаление и&nbsp;кровоточивость, укрепляем дёсны и&nbsp;помогаем сохранить собственные зубы</p><a class="treatment__book" href="#contact" data-service="Пародонтология">Записаться на&nbsp;услугу</a></div>
+            </div>
+            <button class="treatment__toggle" type="button" aria-expanded="false" aria-controls="treatment-more-perio">
+              <span class="visually-hidden">Подробнее: Пародонтология</span>
+              <svg class="treatment__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              <span class="treatment__cross" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="treatment" data-image="implant">
+            <img class="treatment__thumb" src="./img/service-implant-thumb.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <h3 class="treatment__name">Имплантация</h3>
+            <div class="treatment__desc">
+              <p class="treatment__short">Восстановление утраченных зубов с&nbsp;естественным видом</p>
+              <div class="treatment__more" id="treatment-more-implant"><p>Цифровое планирование и&nbsp;щадящая установка: новый зуб выглядит и&nbsp;ощущается как родной</p><a class="treatment__book" href="#contact" data-service="Имплантация">Записаться на&nbsp;услугу</a></div>
+            </div>
+            <button class="treatment__toggle" type="button" aria-expanded="false" aria-controls="treatment-more-implant">
+              <span class="visually-hidden">Подробнее: Имплантация</span>
+              <svg class="treatment__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              <span class="treatment__cross" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="treatment" data-image="prosthetics">
+            <img class="treatment__thumb" src="./img/service-prosthetics-thumb.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <h3 class="treatment__name">Протезирование</h3>
+            <div class="treatment__desc">
+              <p class="treatment__short">Коронки, мосты и&nbsp;протезы для&nbsp;функции и&nbsp;эстетики</p>
+              <div class="treatment__more" id="treatment-more-prosthetics"><p>Возвращаем удобство и&nbsp;ровную улыбку коронками и&nbsp;мостами, которые не&nbsp;отличить от&nbsp;своих зубов</p><a class="treatment__book" href="#contact" data-service="Протезирование">Записаться на&nbsp;услугу</a></div>
+            </div>
+            <button class="treatment__toggle" type="button" aria-expanded="false" aria-controls="treatment-more-prosthetics">
+              <span class="visually-hidden">Подробнее: Протезирование</span>
+              <svg class="treatment__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              <span class="treatment__cross" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="treatment" data-image="therapy">
+            <img class="treatment__thumb" src="./img/service-therapy-thumb.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <h3 class="treatment__name">Терапия</h3>
+            <div class="treatment__desc">
+              <p class="treatment__short">Лечение кариеса и&nbsp;сохранение природных зубов</p>
+              <div class="treatment__more" id="treatment-more-therapy"><p>Бережно лечим кариес и&nbsp;каналы под микроскопом, чтобы сохранить как можно больше живой ткани зуба</p><a class="treatment__book" href="#contact" data-service="Терапия">Записаться на&nbsp;услугу</a></div>
+            </div>
+            <button class="treatment__toggle" type="button" aria-expanded="false" aria-controls="treatment-more-therapy">
+              <span class="visually-hidden">Подробнее: Терапия</span>
+              <svg class="treatment__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              <span class="treatment__cross" aria-hidden="true"></span>
+            </button>
+          </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experts" id="doctors" aria-labelledby="doctors-title">
+      <div class="container">
+        <h2 class="section__title experts__title" id="doctors-title" data-reveal>Наши врачи</h2>
+        <p class="experts__lead muted" data-reveal>Команда опытных врачей, которых объединяют точность, внимание к&nbsp;пациенту и&nbsp;общий стандарт качества лечения.</p>
+        <ul class="experts__grid" data-reveal data-reveal-group>
+          <li class="expert">
+            <img class="expert__photo" src="./img/doctor-morozova.webp" srcset="img/doctor-morozova-480.webp 480w, img/doctor-morozova.webp 800w" sizes="(max-width: 599px) 40vw, (max-width: 900px) 21vw, (max-width: 1200px) 14vw, 16vw" width="800" height="1000" alt="Анна Морозова, ортодонт" loading="lazy" decoding="async">
+            <div class="expert__info">
+              <h3 class="expert__name">Анна Морозова</h3>
+              <p class="expert__role muted">Ортодонт</p>
+              <p class="expert__exp"><span class="expert__years">9+</span> <span class="expert__exp-label muted">лет<br>опыта</span></p>
+              <a class="btn btn--primary expert__cta" href="#contact" data-doctor="Анна Морозова" aria-label="Записаться к врачу: Анна Морозова">Записаться</a>
+            </div>
+          </li>
+          <li class="expert">
+            <img class="expert__photo" src="./img/doctor-belova.webp" srcset="img/doctor-belova-480.webp 480w, img/doctor-belova.webp 800w" sizes="(max-width: 599px) 40vw, (max-width: 900px) 21vw, (max-width: 1200px) 14vw, 16vw" width="800" height="1000" alt="Екатерина Белова, эстетическая стоматология" loading="lazy" decoding="async">
+            <div class="expert__info">
+              <h3 class="expert__name">Екатерина Белова</h3>
+              <p class="expert__role muted">Эстетическая стоматология</p>
+              <p class="expert__exp"><span class="expert__years">7+</span> <span class="expert__exp-label muted">лет<br>опыта</span></p>
+              <a class="btn btn--primary expert__cta" href="#contact" data-doctor="Екатерина Белова" aria-label="Записаться к врачу: Екатерина Белова">Записаться</a>
+            </div>
+          </li>
+          <li class="expert">
+            <img class="expert__photo" src="./img/doctor-orlov.webp" srcset="img/doctor-orlov-480.webp 480w, img/doctor-orlov.webp 800w" sizes="(max-width: 599px) 40vw, (max-width: 900px) 21vw, (max-width: 1200px) 14vw, 16vw" width="800" height="1000" alt="Михаил Орлов, пародонтолог" loading="lazy" decoding="async">
+            <div class="expert__info">
+              <h3 class="expert__name">Михаил Орлов</h3>
+              <p class="expert__role muted">Пародонтолог</p>
+              <p class="expert__exp"><span class="expert__years">21+</span> <span class="expert__exp-label muted">год<br>опыта</span></p>
+              <a class="btn btn--primary expert__cta" href="#contact" data-doctor="Михаил Орлов" aria-label="Записаться к врачу: Михаил Орлов">Записаться</a>
+            </div>
+          </li>
+          <li class="expert">
+            <img class="expert__photo" src="./img/doctor-sokolov.webp" srcset="img/doctor-sokolov-480.webp 480w, img/doctor-sokolov.webp 800w" sizes="(max-width: 599px) 40vw, (max-width: 900px) 21vw, (max-width: 1200px) 14vw, 16vw" width="800" height="1000" alt="Дмитрий Соколов, хирург-имплантолог" loading="lazy" decoding="async">
+            <div class="expert__info">
+              <h3 class="expert__name">Дмитрий Соколов</h3>
+              <p class="expert__role muted">Хирург-имплантолог</p>
+              <p class="expert__exp"><span class="expert__years">15+</span> <span class="expert__exp-label muted">лет<br>опыта</span></p>
+              <a class="btn btn--primary expert__cta" href="#contact" data-doctor="Дмитрий Соколов" aria-label="Записаться к врачу: Дмитрий Соколов">Записаться</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section results" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <h2 class="section__title results__title" id="results-title" data-reveal>Улыбки до <span class="second">и&nbsp;после</span></h2>
+      </div>
+      <div class="results__carousel" data-reveal role="region" aria-roledescription="карусель" aria-label="Результаты лечения: до и после">
+        <div class="results__stage">
+          <div class="results__viewport">
+          <div class="result-slide" role="group" aria-roledescription="слайд" aria-label="1 из 4">
+            <figure class="result-card"><img src="./img/result-1-before.webp" width="600" height="700" alt="До: Неровные зубы с желтоватым оттенком" loading="lazy" decoding="async"></figure>
+            <figure class="result-card result-card--after"><img src="./img/result-1-after.webp" width="600" height="700" alt="После: Ровные белые зубы после элайнеров и отбеливания" loading="lazy" decoding="async"></figure>
+          </div>
+          <div class="result-slide" role="group" aria-roledescription="слайд" aria-label="2 из 4">
+            <figure class="result-card"><img src="./img/result-2-before.webp" width="600" height="700" alt="До: Щель между передними зубами" loading="lazy" decoding="async"></figure>
+            <figure class="result-card result-card--after"><img src="./img/result-2-after.webp" width="600" height="700" alt="После: Передние зубы без щели после реставрации" loading="lazy" decoding="async"></figure>
+          </div>
+          <div class="result-slide" role="group" aria-roledescription="слайд" aria-label="3 из 4">
+            <figure class="result-card"><img src="./img/result-3-before.webp" width="600" height="700" alt="До: Потемневший передний зуб" loading="lazy" decoding="async"></figure>
+            <figure class="result-card result-card--after"><img src="./img/result-3-after.webp" width="600" height="700" alt="После: Ровный цвет зубов после установки виниров" loading="lazy" decoding="async"></figure>
+          </div>
+          <div class="result-slide" role="group" aria-roledescription="слайд" aria-label="4 из 4">
+            <figure class="result-card"><img src="./img/result-4-before.webp" width="600" height="700" alt="До: Скученные неровные зубы" loading="lazy" decoding="async"></figure>
+            <figure class="result-card result-card--after"><img src="./img/result-4-after.webp" width="600" height="700" alt="После: Ровные зубы после лечения элайнерами" loading="lazy" decoding="async"></figure>
+          </div>
+          </div>
+          <button class="results__arrow results__arrow--prev" type="button" data-dir="prev" aria-label="Предыдущий результат">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+          </button>
+          <p class="results__status" data-status aria-live="polite">Слайд 1 из&nbsp;4</p>
+          <button class="results__arrow results__arrow--next" type="button" data-dir="next" aria-label="Следующий результат">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+        <div class="container">
+          <div class="results__quote" data-quote>
+          <blockquote class="results__quote-item">
+            <p>«Полтора года носила элайнеры, потом сделали бережное отбеливание. Теперь улыбаюсь на&nbsp;всех фото и&nbsp;не&nbsp;прикрываю рот рукой.»</p>
+            <footer>Ольга, элайнеры и&nbsp;отбеливание</footer>
+          </blockquote>
+          <blockquote class="results__quote-item">
+            <p>«Щель между передними зубами закрыли за&nbsp;два визита. Без&nbsp;боли, а&nbsp;результат выглядит так, будто так было всегда.»</p>
+            <footer>Андрей, реставрация</footer>
+          </blockquote>
+          <blockquote class="results__quote-item">
+            <p>«Потемневший зуб много лет портил улыбку. Виниры подобрали точно в&nbsp;тон — никто не&nbsp;верит, что это не&nbsp;мои зубы.»</p>
+            <footer>Марина, виниры</footer>
+          </blockquote>
+          <blockquote class="results__quote-item">
+            <p>«Думала, что исправлять прикус во взрослом возрасте поздно. Через год с&nbsp;элайнерами зубы ровные, а&nbsp;процесс был спокойным и&nbsp;понятным.»</p>
+            <footer>Дарья, ортодонтия</footer>
+          </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="reviews" aria-labelledby="reviews-title">
+      <div class="container testimonials__grid">
+        <!-- Заголовок первым в DOM: место в сетке задано grid-area, навигация по заголовкам не пропускает первый отзыв -->
+        <h2 class="testimonials__title" id="reviews-title" data-reveal>Отзывы <span class="accent">пациентов</span></h2>
+        <figure class="review" data-reveal>
+          <img class="review__avatar" src="./img/avatar-4.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+          <blockquote class="review__text"><p>«Первая чистка, которая мне правда понравилась. Всё очень бережно и&nbsp;на&nbsp;удивление комфортно.»</p></blockquote>
+          <figcaption class="review__meta"><span class="review__name">Елена</span><time class="review__date" datetime="2026-03-14">14 марта 2026</time></figcaption>
+        </figure>
+        <figure class="review" data-reveal>
+          <img class="review__avatar" src="./img/avatar-6.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+          <blockquote class="review__text"><p>«Всё объяснили понятно, без&nbsp;навязывания лишнего. Чувствовала себя спокойно от&nbsp;начала до&nbsp;конца.»</p></blockquote>
+          <figcaption class="review__meta"><span class="review__name">Мария</span><time class="review__date" datetime="2026-04-02">2 апреля 2026</time></figcaption>
+        </figure>
+        <p class="testimonials__word" aria-hidden="true" data-decorative data-parallax="x">testimonials</p>
+        <figure class="review" data-reveal>
+          <img class="review__avatar" src="./img/avatar-5.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+          <blockquote class="review__text"><p>«Ставил имплант и&nbsp;боялся зря. Зуб как свой, а&nbsp;врач был на&nbsp;связи после каждого этапа.»</p></blockquote>
+          <figcaption class="review__meta"><span class="review__name">Виктор</span><time class="review__date" datetime="2026-05-21">21 мая 2026</time></figcaption>
+        </figure>
+        <figure class="review" data-reveal>
+          <img class="review__avatar" src="./img/avatar-7.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+          <blockquote class="review__text"><p>«Зубы стали гладкими и&nbsp;заметно светлее. Обязательно вернусь на&nbsp;следующий осмотр.»</p></blockquote>
+          <figcaption class="review__meta"><span class="review__name">Наталья</span><time class="review__date" datetime="2026-06-09">9 июня 2026</time></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__main">
+          <h2 class="section__title contact__title" id="contact-title" data-reveal>Свяжитесь с&nbsp;нами</h2>
+          <form class="booking" data-booking novalidate data-reveal>
+            <p class="demo-note">Демонстрация. Данные никуда не&nbsp;отправляются</p>
+            <div class="booking__fields">
+              <div class="field">
+                <label class="field__label" for="booking-name">Имя</label>
+                <input class="field__input" id="booking-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" aria-describedby="booking-name-error" data-error="booking-name-error">
+                <p class="field__error" id="booking-name-error"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="booking-phone">Телефон</label>
+                <input class="field__input" id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" aria-describedby="booking-phone-error" data-error="booking-phone-error">
+                <p class="field__error" id="booking-phone-error"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="booking-topic">Услуга или&nbsp;врач</label>
+                <select class="field__input field__select" id="booking-topic" name="topic">
+                  <option value="Нужна консультация">Нужна консультация</option>
+                  <optgroup label="Услуги"><option value="Ортодонтия">Ортодонтия</option><option value="Эстетическая стоматология">Эстетическая стоматология</option><option value="Пародонтология">Пародонтология</option><option value="Имплантация">Имплантация</option><option value="Протезирование">Протезирование</option><option value="Терапия">Терапия</option></optgroup>
+                  <optgroup label="Врачи"><option value="Анна Морозова">Анна Морозова</option><option value="Екатерина Белова">Екатерина Белова</option><option value="Михаил Орлов">Михаил Орлов</option><option value="Дмитрий Соколов">Дмитрий Соколов</option></optgroup>
+                </select>
+              </div>
+              <button class="btn btn--primary booking__submit" type="submit">Записаться</button>
+            </div>
+            <p class="booking__status" role="status" data-form-status></p>
+            <button class="btn booking__edit" type="button" data-form-edit hidden>Изменить данные</button>
+          </form>
+        </div>
+        <img data-reveal class="contact__photo" src="./img/interior-1.webp" width="1200" height="900" alt="Светлый кабинет клиники с двумя стоматологическими креслами" loading="lazy" decoding="async">
+        <img data-reveal class="contact__photo" src="./img/interior-2.webp" width="1200" height="900" alt="Кресло пациента у окна в кабинете клиники" loading="lazy" decoding="async">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="marquee" aria-hidden="true" data-decorative>
+      <div class="marquee__track">
+        <div class="marquee__group"><span>Ортодонтия</span><span>Эстетическая стоматология</span><span>Пародонтология</span><span>Имплантация</span><span>Протезирование</span><span>Терапия</span></div>
+        <div class="marquee__group"><span>Ортодонтия</span><span>Эстетическая стоматология</span><span>Пародонтология</span><span>Имплантация</span><span>Протезирование</span><span>Терапия</span></div>
+      </div>
+    </div>
+    <div class="container footer__grid" data-reveal data-reveal-group>
+      <nav class="footer__nav footer__nav--sections" aria-label="Разделы сайта">
+        <p class="footer__heading">Разделы</p>
+        <ul>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#doctors">Врачи</a></li>
+          <li><a href="#results">Результаты</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav" aria-label="Пациентам">
+        <p class="footer__heading">Пациентам</p>
+        <ul>
+          <li><a href="#contact">Записаться</a></li>
+          <li><a href="#results">До&nbsp;и&nbsp;после</a></li>
+          <li><a href="#top">Наверх</a></li>
+        </ul>
+      </nav>
+      <form class="footer-phone" data-footer-phone novalidate aria-labelledby="footer-phone-title">
+        <p class="footer-phone__title" id="footer-phone-title">Перезвоним вам</p>
+        <div class="footer-phone__row">
+          <div class="field footer-phone__field">
+            <label class="field__label" for="footer-phone">Телефон</label>
+            <input class="field__input" id="footer-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" aria-describedby="footer-phone-error footer-phone-note" data-error="footer-phone-error">
+          </div>
+          <button class="btn btn--primary" type="submit">Жду звонка</button>
+        </div>
+        <p class="field__error" id="footer-phone-error"></p>
+        <p class="footer-phone__note" id="footer-phone-note">Демонстрация. Номер никуда не&nbsp;отправляется</p>
+        <p class="footer-phone__status" role="status" data-form-status></p>
+      </form>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 evident</p>
+      <p>Концепт сайта для&nbsp;портфолио. Клиника, врачи, отзывы и&nbsp;цифры вымышлены. Дизайн по&nbsp;визуальному референсу <a href="https://www.behance.net/gallery/253595593/Dental-Clinic-Website-Landing-Page-Design" target="_blank" rel="noopener">Daria Kharkova</a></p>
+    </div>
+    <p class="footer__word" aria-hidden="true" data-decorative data-parallax="x">evident</p>
+  </footer>
+</body>
+</html>
