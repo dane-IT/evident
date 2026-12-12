@@ -31,8 +31,8 @@
       }, 4000);
     }
   </script>
-  <script type="module" crossorigin src="./assets/index-DXbzhZQk.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-AR-R5ICy.css">
+  <script type="module" crossorigin src="./assets/index-D6GpvA0m.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BB5u3sps.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к&nbsp;содержанию</a>
@@ -87,7 +87,6 @@
           <canvas class="tooth__canvas" aria-hidden="true"></canvas>
         </div>
         <p class="hero__caption hero__caption--left" data-intro style="--d: 500">Уверенная улыбка<br>начинается здесь</p>
-        <p class="hero__caption hero__caption--right" data-intro style="--d: 580">Частный подход<br>к&nbsp;лечению</p>
       </div>
       <div class="hero__trust" data-intro style="--d: 680">
         <ul class="avatars" aria-hidden="true">
@@ -137,10 +136,12 @@
           <p class="approach__text muted">Спокойное пространство, где тревогу сменяет уверенность. Каждое лечение подбирается индивидуально и&nbsp;проводится на&nbsp;современном оборудовании — аккуратно и&nbsp;понятно от&nbsp;первого визита до&nbsp;результата.</p>
         </div>
         <ul class="values" data-reveal data-reveal-group>
-          <li class="value" style="--a: -56deg; --spin: 50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">спокойная атмосфера</span></li>
-          <li class="value" style="--a: -3deg; --spin: -50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">персональный план</span></li>
-          <li class="value" style="--a: 212deg; --spin: 50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">современные технологии</span></li>
-          <li class="value" style="--a: 147deg; --spin: -50deg"><span class="value__orbit" aria-hidden="true"></span><span class="value__label">внимание к&nbsp;деталям</span></li>
+          <!-- Дуга и точка: --a — где точка в начале, --arc — длина дуги в градусах, --off сдвигает дугу по другую сторону от точки,
+               --dir — куда бежит точка (дуга тянется за ней хвостом), --dur — время круга -->
+          <li class="value" style="--a: -65deg; --arc: 280; --off: 0; --dir: -1; --dur: 20s"><svg class="value__orbit" aria-hidden="true" focusable="false"><circle class="value__arc" cx="50%" cy="50%" r="47.5%" pathLength="360"/><circle class="value__dot" cx="50%" cy="2.5%" r="2.3%"/></svg><span class="value__label">спокойная атмосфера</span></li>
+          <li class="value" style="--a: -4deg; --arc: 265; --off: 0; --dir: -1; --dur: 24s"><svg class="value__orbit" aria-hidden="true" focusable="false"><circle class="value__arc" cx="50%" cy="50%" r="47.5%" pathLength="360"/><circle class="value__dot" cx="50%" cy="2.5%" r="2.3%"/></svg><span class="value__label">персональный план</span></li>
+          <li class="value" style="--a: 215deg; --arc: 290; --off: -70; --dir: 1; --dur: 22s"><svg class="value__orbit" aria-hidden="true" focusable="false"><circle class="value__arc" cx="50%" cy="50%" r="47.5%" pathLength="360"/><circle class="value__dot" cx="50%" cy="2.5%" r="2.3%"/></svg><span class="value__label">современные технологии</span></li>
+          <li class="value" style="--a: 135deg; --arc: 255; --off: -105; --dir: 1; --dur: 26s"><svg class="value__orbit" aria-hidden="true" focusable="false"><circle class="value__arc" cx="50%" cy="50%" r="47.5%" pathLength="360"/><circle class="value__dot" cx="50%" cy="2.5%" r="2.3%"/></svg><span class="value__label">внимание к&nbsp;деталям</span></li>
         </ul>
       </div>
     </section>
@@ -407,12 +408,6 @@
   </main>
 
   <footer class="site-footer">
-    <div class="marquee" aria-hidden="true" data-decorative>
-      <div class="marquee__track">
-        <div class="marquee__group"><span>Ортодонтия</span><span>Эстетическая стоматология</span><span>Пародонтология</span><span>Имплантация</span><span>Протезирование</span><span>Терапия</span></div>
-        <div class="marquee__group"><span>Ортодонтия</span><span>Эстетическая стоматология</span><span>Пародонтология</span><span>Имплантация</span><span>Протезирование</span><span>Терапия</span></div>
-      </div>
-    </div>
     <div class="container footer__grid" data-reveal data-reveal-group>
       <nav class="footer__nav footer__nav--sections" aria-label="Разделы сайта">
         <p class="footer__heading">Разделы</p>
@@ -448,7 +443,6 @@
     </div>
     <div class="container footer__bottom">
       <p>© 2026 evident</p>
-      <p>Концепт сайта для&nbsp;портфолио. Клиника, врачи, отзывы и&nbsp;цифры вымышлены. Дизайн по&nbsp;визуальному референсу <a href="https://www.behance.net/gallery/253595593/Dental-Clinic-Website-Landing-Page-Design" target="_blank" rel="noopener">Daria Kharkova</a></p>
     </div>
     <p class="footer__word" aria-hidden="true" data-decorative data-parallax="x">evident</p>
   </footer>
